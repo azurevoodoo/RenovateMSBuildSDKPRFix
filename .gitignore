@@ -1,0 +1,4 @@
+# Build outputs (if projects are built locally)
+**/bin/
+**/obj/
+.vs/
